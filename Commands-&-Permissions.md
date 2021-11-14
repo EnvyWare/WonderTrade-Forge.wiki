@@ -32,3 +32,14 @@ Permission: `wonder.trade.command.reset.cooldown`
 Aliases:
 * resetcooldown
 * rc
+
+### Admin Command
+The command to view the wonder trade pool via the UI. 
+
+Permission `wonder.trade.forge.command.admin`
+
+Aliases:
+* admin
+* view
+* adminview
+* av
